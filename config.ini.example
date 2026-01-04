@@ -1,0 +1,48 @@
+# Windows Update管理工具 - 配置文件示例
+# 复制此文件为 config.ini 并根据需要修改设置
+
+[general]
+# 是否首次运行
+first_run = true
+# 是否开机自启动
+auto_start = false
+# 界面语言
+language = zh_CN
+
+[theme]
+# 是否自动适配系统主题
+auto_theme = true
+# 手动主题设置 (light/dark)
+manual_theme = light
+
+[background]
+# 是否启用后台运行
+background_run = true
+# 是否启用进程隐藏
+process_hiding = false
+# 是否启动时最小化
+start_minimized = false
+# 唤醒快捷键组合
+hotkey_combination = Ctrl+Alt+U
+
+[update]
+# 是否自动检查更新
+auto_check = true
+# 检查更新间隔（秒）
+check_interval = 3600
+# 是否启用更新通知
+notification_enabled = true
+# 检查的更新类型（逗号分隔）
+update_types = security,cumulative,driver
+# 是否接管系统更新
+system_takeover = false
+
+[advanced]
+# 日志级别 (DEBUG/INFO/WARNING/ERROR)
+log_level = INFO
+# 日志保留天数
+log_retention_days = 30
+# 是否自动清理缓存
+cache_cleanup_auto = false
+# 修改前是否备份
+backup_before_modify = true
